@@ -249,7 +249,7 @@ public class EntityPlayerBoss extends EntityGiantZombie implements IRangedAttack
         tasks.removeTask(getAiBow());
         // if (this.melee == null) {
         setMeleeWeapons();
-        tasks.addTask(4, this.getAiMelee());
+        tasks.addTask(4, this.getAiRanged(this, 1.0D, 20, 15.0F));
       //}
       break;
       case FIRE:
