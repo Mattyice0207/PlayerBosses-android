@@ -43,6 +43,7 @@ import net.minecraft.world.BossInfoServer;
 import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.World;
 import net.minecraftforge.fml.client.registry.IRenderFactory;
+import net.minecraft.entity.ai.EntityAIAttackRanged;
 
 public class EntityPlayerBoss extends EntityGiantZombie implements IRangedAttackMob {
 
