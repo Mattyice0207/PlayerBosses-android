@@ -238,7 +238,14 @@ public class EntityPlayerBoss extends EntityGiantZombie implements IRangedAttack
     //else stay
     setCombatTask();
   }
+private EntityAIAttackRanged ranged;
 
+public EntityAIAttackRanged getAiRanged() {
+  if (ranged == null) {
+    ranged = new EntityAIAttackRanged(this, 1.0D, 20, 15.0F);
+  }
+  return ranged;
+}
   public void setCombatTask() {
     switch (this.attackType) {
       case RANGED:
@@ -249,7 +256,7 @@ public class EntityPlayerBoss extends EntityGiantZombie implements IRangedAttack
         tasks.removeTask(getAiBow());
         // if (this.melee == null) {
         setMeleeWeapons();
-        tasks.addTask(4, this.getAiRanged(this, 1.0D, 20, 15.0F));
+        tasks.addTask(4, this.getAiRanged());
       //}
       break;
       case FIRE:
